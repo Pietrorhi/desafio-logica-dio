@@ -1,31 +1,23 @@
 let nomeHeroi = "Rhian";
-let quantidadeXp = 5000;
-let classeHeroi = [
-  "Ferro",
-  "Bronze",
-  "Prata",
-  "Ouro",
-  "Platina",
-  "Ascendente",
-  "Imortal",
-  "Radiante",
-];
+let quantidadeXp = 9450;
+let ranking;
 
 if (quantidadeXp < 1000) {
-  console.log(`Sua classificação é Ferro`);
+  ranking = "Ferro";
 } else if (quantidadeXp >= 1000 && quantidadeXp < 2000) {
-  console.log(`Sua classificação é Bronze`);
+  ranking = "Bronze";
 } else if (quantidadeXp >= 2000 && quantidadeXp < 5000) {
-  console.log(`Sua classificação é Prata`);
+  ranking = "Prata";
 } else if (quantidadeXp >= 5000 && quantidadeXp < 7000) {
-  console.log(`Sua classificação é Ouro`);
+  ranking = "Ouro";
 } else if (quantidadeXp >= 7000 && quantidadeXp < 8000) {
-  console.log(`Sua classificação é Platina`);
+  ranking = "Platina";
 } else if (quantidadeXp >= 8000 && quantidadeXp < 9000) {
-  console.log(`Sua classificação é Ascendente`);
+  ranking = "Ascendente";
 } else if (quantidadeXp >= 9000 && quantidadeXp < 10000) {
-  console.log(`Sua classificação é Imortal`);
+  ranking = "Imortal";
 } else {
   quantidadeXp > 10000;
-  console.log(`Sua classificação é Radiante`);
+  ranking = "Radiante";
 }
+console.log(`O Herói de nome ${nomeHeroi} está no ranking ${ranking}`);
